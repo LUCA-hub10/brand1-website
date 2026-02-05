@@ -1,0 +1,28 @@
+/* ==============================
+   VeryDerm – Typography Poppins pour paragraphs in Cover
+============================== */
+
+body .wp-block-cover .wp-block-cover__inner-container p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #fffffff; !important;
+    margin-bottom: 5.2em !important;
+  text-align: left !important; 🔒 force Astra/Gutenberg 
+     margin-left: 10% ;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    body .wp-block-cover .wp-block-cover__inner-container p {
+        font-size: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    body .wp-block-cover .wp-block-cover__inner-container p {
+        font-size: 14px;
+    }
+}

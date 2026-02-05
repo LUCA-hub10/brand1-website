@@ -1,0 +1,156 @@
+/* Icône Swiss responsive 
+.swiss_icon img {
+    width: 92px; /* taille par défaut sur desktop 
+    height: auto; /* conserve les proportions
+}
+
+/* Mobile 
+@media (max-width: 768px) {
+    .swiss_icon img {
+        width: 60px; /* réduit l’icône sur mobile 
+        height: auto;
+    }
+}
+
+/* 
+.product {
+    transition: all 0.25s ease;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+*/
+
+#newsletter-section {
+    background-color: #dff3f9;
+    display: grid;
+    grid-template-columns: auto 17%;
+}
+/*
+
+body .wp-block-cover .wp-block-cover__inner-container p.ml2 {
+  font-weight: 800;
+  font-size: 2.4em;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  text-align: center;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+body .wp-block-cover .wp-block-cover__inner-container p.ml2 .letter {
+  display: inline-block;
+  margin-right: 0.03em;
+}
+
+
+.wc-block-components-product-image__inner-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.wc-block-components-product-image__inner-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity .4s ease;
+}
+
+.wc-block-components-product-image__inner-container .hover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity .4s ease;
+  z-index: 2;
+}
+
+.wc-block-components-product-image__inner-container:hover > img {
+  opacity: 0;
+}
+
+.wc-block-components-product-image__inner-container:hover .hover-img {
+  opacity: 1;
+}*/
+
+
+/* =====================================================
+   Classe pour images centrées et responsive - Astra Child
+===================================================== */
+.img-centered {
+    display: block;            /* Affiche l'image comme un bloc */
+    margin-left: auto;         /* Centre horizontalement */
+    margin-right: auto;        /* Centre horizontalement */
+    box-sizing: border-box;    /* Inclut padding/border dans la taille */
+    max-width: 100%;           /* L'image ne dépasse jamais son conteneur */
+    height: auto;              /* Hauteur proportionnelle */
+    vertical-align: bottom;    /* Alignement vertical (optionnel) */		
+}
+
+/* ==========================
+   Responsive Tablette (1024px et moins)
+========================== */
+@media (max-width: 1024px) {
+    .img-centered {
+        max-width: 90%;       /* Réduit légèrement sur tablette */
+    }
+}
+
+/* ==========================
+   Responsive Mobile (768px et moins)
+========================== */
+@media (max-width: 768px) {
+    .img-centered {
+        max-width: 100%;      /* S'adapte à l'écran mobile */
+    }
+}
+
+/* ==========================
+   Texte centré sur tablette en deux paragraphes
+========================== */
+@media (max-width: 1024px) {
+    .has-text-align-center.has-small-font-size {
+        /* Force un retour à la ligne avant le milieu du texte 
+         Ici on simule 2 paragraphes en séparant avec un ::after ou en ligne 
+    /*   white-space: pre-line;  respecte les sauts de ligne */
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+
+  .has-text-align-center.has-small-font-size {
+    font-size: 16px;
+    line-height: 1.4;
+    max-width: 420px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .wp-block-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+}
+
+
+
+@media (min-width: 768px) {
+  .hide-desktop-img {
+    display: none !important;
+  }
+}
+
+/* Masquer l'image sur mobile */
+@media (max-width: 767px) {
+  .hide-mobile-img {
+    display: none !important;
+  }
+}

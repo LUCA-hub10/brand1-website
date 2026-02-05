@@ -1,0 +1,42 @@
+/* === Woo Product Hover Image (Astra Child) === */
+
+.wc-block-components-product-image {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Image principale */
+.wc-block-components-product-image img.attachment-woocommerce_thumbnail {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.4s ease;
+}
+
+/* Image hover injectée en JS */
+.wc-product-hover-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+/* Hover */
+.wc-block-components-product-image:hover img.attachment-woocommerce_thumbnail {
+  opacity: 0;
+}
+
+.wc-block-components-product-image:hover .wc-product-hover-image {
+  opacity: 1;
+}
+
+/* Mobile : désactiver le hover 
+@media (max-width: 768px) {
+  .wc-product-hover-image {
+    display: none;
+  }
+} */

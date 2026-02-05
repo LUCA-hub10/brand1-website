@@ -1,0 +1,70 @@
+/* ================================
+   VeryDerm – Image Effects
+================================ */
+
+img {
+    transition: transform .5s ease;
+}
+
+.vd-card:hover img,
+.woocommerce ul.products li.product:hover img {
+    transform: scale(1.05);
+}
+
+/* PAR DÉFAUT : images visibles */
+.best-selling-products li.product img {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: all 0.6s ease;
+}
+
+/* Animation seulement si JS actif */
+.best-selling-products.animate li.product img {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+}
+
+.best-selling-products.animate li.product.visible img {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Hover */
+.best-selling-products li.product:hover img {
+  transform: scale(1.05);
+}
+
+
+
+/* Desktop */
+.wp-block-cover {
+    min-height: 70vh;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .wp-block-cover {
+        min-height: 50vh;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .wp-block-cover {
+        min-height: 40vh;
+    }
+}
+
+/* Tablette – focus un peu plus haut */
+@media (max-width: 1024px) {
+    .wp-block-cover__background {
+        background-position: center top;
+    }
+}
+
+/* Mobile – focus encore plus haut */
+@media (max-width: 768px) {
+    .wp-block-cover__background {
+        background-position: center 20%;
+    }
+}

@@ -1,0 +1,19 @@
+/* ================================
+   VeryDerm – Premium Buttons
+================================ */
+
+.button,
+button,
+.wp-block-button__link {
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    transition: all .35s ease;
+}
+
+.button:hover,
+button:hover,
+.wp-block-button__link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(6,75,116,.18);
+}

@@ -1,0 +1,213 @@
+/* ================================
+   VeryDerm – Newsletter Popup
+================================ */
+
+#newsletterPopup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+
+#newsletterPopup .popup-content {
+  background-color: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 450px;
+  text-align: left;s
+  position: relative;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  font-family: 'Inter', sans-serif;
+}
+
+#newsletterPopup .close {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #333;
+}
+
+#newsletterPopup h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+#newsletterPopup p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+#newsletterPopup label {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+#newsletterPopup input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#newsletterPopup input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+#newsletterPopup button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#newsletterPopup button[type="submit"]:hover {
+  background-color: #333;
+}
+
+#newsletterMessage {
+  font-size: 14px;
+  margin-top: 10px;
+  color: green;
+}
+
+
+
+
+
+/* ================================
+   VeryDerm – Newsletter Popup
+================================ 
+
+#newsletterPopup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTAINER
+#newsletterPopup .popup-content {
+  background: #fff;
+  width: 92%;
+  max-width: 980px;
+  height: 540px;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+  font-family: 'Inter', sans-serif;
+  position: relative;
+}
+
+/* IMAGE GAUCHE – intégrée en CSS 
+#newsletterPopup .popup-image {
+  width: 45%;
+  background-image: url("/wp-content/uploads/2026/01/newsletter-popup.jpg");  🔁 change par ton image 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* FORMULAIRE DROIT 
+#newsletterPopup .popup-form {
+  width: 55%;
+  padding: 40px 45px;
+  overflow-y: auto;
+}
+
+/* CLOSE 
+#newsletterPopup .close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #333;
+}
+
+/* TEXTES 
+#newsletterPopup h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+#newsletterPopup p {
+  font-size: 15px;
+  margin-bottom: 18px;
+  color: #555;
+}
+
+#newsletterPopup label {
+  font-size: 13px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+#newsletterPopup input[type="email"] {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+#newsletterPopup button[type="submit"] {
+  padding: 12px 22px;
+  border: 1px solid #000;
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#newsletterPopup button[type="submit"]:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* RESPONSIVE 
+@media (max-width: 768px) {
+  #newsletterPopup .popup-content {
+    flex-direction: column;
+    height: auto;
+    max-width: 95%;
+  }
+
+  #newsletterPopup .popup-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  #newsletterPopup .popup-form {
+    width: 100%;
+    padding: 25px;
+  }
+}
+
+*/

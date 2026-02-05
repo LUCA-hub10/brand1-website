@@ -1,0 +1,46 @@
+/* ================================
+   VeryDerm Loader CSS (isolé)
+================================ */
+
+#vd-loader {
+    position: fixed;
+    inset: 0;
+    background: #ffffff;
+    z-index: 99999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: opacity .6s ease, visibility .6s ease;
+}
+
+#vd-loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+#vd-loader .vd-loader-logo {
+    width: 180px;
+    max-width: 60%;
+    animation: vdPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes vdPulse {
+    0%, 100% {
+        transform: scale(0.95);
+        opacity: 0.4;
+    }
+    50% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    #vd-loader .vd-loader-logo {
+        width: 120px;
+    }
+}
